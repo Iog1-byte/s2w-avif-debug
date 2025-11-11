@@ -1,0 +1,1150 @@
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: S2W - Import Shopify to WooCommerce Premium\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-23 11:02+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: \n"
+"Language: \n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.2.2; wp-5.1.1"
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:275
+msgid " of "
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:161
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:187
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:198
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:218
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:240
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:297
+msgid " View"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1294
+msgid "(*Required)"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1131
+msgid "*It's faster than importing images while importing products."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:123
+msgid "10000"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:115
+msgid "3000"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:131
+msgid "512M"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1162
+msgid "A product is checked for existence by its handle(slug)"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:334
+msgid "Actions"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:45
+msgctxt "Admin menu name"
+msgid "Failed Images"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:227
+msgid "All error images"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:464
+msgid "Are you sure you want to delete all items on this page?"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:463
+msgid "Are you sure you want to delete this?"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:135
+msgid ""
+"Automatically create customer if not exist when new order is imported "
+"successfully"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:109
+msgid "Automatically sync Shopify orders"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:110
+msgid "Automatically sync Shopify products"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1180
+msgid "Barcode"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:253
+msgid "Billing Address"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:673
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:149
+msgid "Billing address"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:236
+msgid ""
+"By default, the paid order date is determined by the order transaction date, "
+"independently of the order API. As a result, there will be a separate "
+"section with a distinct synchronization option."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/functions.php:133
+msgid "Can not detect file type"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:990
+msgid "Can not open file"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:772
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1152
+msgid "Cancel"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1276
+msgid "Change Cron orders sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1275
+msgid "Change Cron products sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1273
+msgid "Change the plugin's main settings and import data via API"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1277
+msgid "Change webhooks settings"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:882
+msgid "Checking file..."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1208
+msgid "Choose categories you want to add imported products to"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1221
+msgid ""
+"Column mapping for importing inventory. \"Variant Inventory Qty\" can be "
+"mapped from multiple locations."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1223
+msgid "Column mapping for importing products."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1230
+msgid "Column name"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1384
+msgid "Continue"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:226
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:310
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:351
+msgid "Copy"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:127
+msgid "Create customer"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:48
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:59
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:60
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:74
+msgid "Cron Orders Sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:93
+msgid "Cron Orders Sync is currently DISABLED"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:48
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:59
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:60
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:74
+msgid "Cron Products Sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:93
+msgid "Cron Products Sync is currently DISABLED"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:270
+msgid "Current Page"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:676
+msgid "Customer"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:161
+msgid "Customer exists "
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:101
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:328
+msgid "Customers"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:342
+msgid "Customers Webhook URL"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:256
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:677
+msgid "Date paid"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:140
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:221
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:140
+msgid "Day(s)"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:410
+msgid "Delete"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:312
+msgid "Delete All"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:312
+msgid "Delete all failed images on current page"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:372
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1171
+msgid "Description"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1093
+msgid "Disable background processing"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1249
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1273
+msgid "Do not import"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:195
+msgid "Do not sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:202
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1176
+msgid "Draft"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:315
+msgid "Empty List"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:121
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:252
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:266
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:336
+msgid "Enable"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:101
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:102
+msgid "Enable cron"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1373
+msgid ""
+"Enable this if this CSV file is an inventory exported file. This will only "
+"update inventory of existing products. Inventories from all Shopify "
+"locations will be accumulated and set to respective WooCommerce product."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:268
+msgid ""
+"Enable this option to exclusively update products that have already been "
+"imported through the webhook."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:729
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1109
+msgid ""
+"Enable this option to sync product/order data imported from the previous "
+"version 1.2"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:113
+msgid "Enter ids of Shopify items separated by \",\" to import."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:886
+msgid "Error"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:885
+msgid "Error: No data"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:884
+msgid "Error: The Start at row must be smaller than {max_row} for this file"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:887
+msgid "Error: {error}"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:204
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:205
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1279
+msgid "Failed Images"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:175
+msgid ""
+"File is empty. Please upload something more substantial. This error could "
+"also be caused by uploads being disabled in your php.ini or by post_max_size "
+"being defined as smaller than upload_max_filesize in php.ini."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:178
+msgid "File is error."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:997
+msgid "File not exists"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/functions.php:130
+msgid "File type is not permitted"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:115
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:116
+msgid "Force sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:181
+msgid "From Shopify"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:255
+msgid "Fulfillments"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:374
+msgid "Gallery"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1057
+msgid "Get"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1056
+msgid "Get all Shopify metafield keys of current product"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:159
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:159
+msgid "Hour"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://villatheme.com"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://villatheme.com/extensions/s2w-import-shopify-to-woocommerce"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1150
+msgid "If a product exists"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1144
+msgid ""
+"If enabled, slug will be set from Shopify product Handle. Otherwise, slug "
+"will generated from product Title"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:331
+msgid "Image"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:332
+msgid "Image alt"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1173
+msgid "Images"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:408
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:116
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:968
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1314
+msgid "Import"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:310
+msgid "Import All"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:310
+msgid "Import all failed images on current page"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:75
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:76
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1278
+msgid "Import by ID"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:888
+msgid "Import completed."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:128
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:129
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1274
+msgid "Import CSV"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:109
+#, php-format
+msgid ""
+"Import CSV and Error logs(below files will be automatically deleted by "
+"WooCommerce after %s days from the day they were created)"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1079
+msgid "Import description images"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1107
+msgid "Import images"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1121
+msgid "Import images after importing products"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1087
+msgid "Import images from product description in the background."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1365
+msgid "Import inventory by CSV"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1157
+msgid "Import normally"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:930
+msgid "Import Product From CSV file"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:89
+msgid "Import products, orders or customers by ID"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:71
+msgid "Import Shopify to WooCommerce log files"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:188
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:219
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:298
+msgid "Import successfully"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:883
+msgid "Importing..."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:327
+msgid "Index"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:485
+msgid "Invalid data"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:158
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:162
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:166
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:724
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:732
+msgid "Invalid file."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1170
+msgid "Inventory"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1136
+msgid "Keep product slug"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:97
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:116
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:258
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:276
+msgid "Last sync: "
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:238
+msgid "Leave blank to sync products from all categories"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:675
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:151
+msgid "Line items"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:91
+msgid "Log Directory Writable"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:35
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:39
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:44
+msgid "Log file not found."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:57
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:58
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1280
+msgid "Logs"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1231
+msgid "Map to field"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:126
+msgid "Memory Limit"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1181
+msgid "Metafields"
+msgstr ""
+
+#. Description of the plugin
+msgid ""
+"Migrate products, customers, orders... from Shopify store to WooCommerce"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:33
+msgid "Minimum recommended value"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:170
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:170
+msgid "Minute"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:984
+msgid ""
+"Name & Value pair for Option2/Option3 should be mapped or should not be "
+"mapped together(eg: If Option2 Name is mapped, Option2 Value must be mapped, "
+"too)"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:296
+msgid "Next Page"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:134
+msgid "No data"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:30
+msgid "No log file selected."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:261
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:520
+msgid "Not found"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:47
+msgid "Not supported"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1057
+msgid "Only import products from this row on."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1129
+msgid "Only start importing images after all products are imported"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:212
+msgid "Only sync orders created in the last x day(s):"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:190
+msgid "Only sync orders with status:"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:216
+msgid "Only sync products of these categories:"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:190
+msgid "Only sync products with status:"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:31
+msgid "Option name"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:880
+msgid "Option2 Name & Option2 Value should both be mapped or not mapped"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:881
+msgid "Option3 Name & Option3 Value should both be mapped or not mapped"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:671
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:147
+msgid "Order date"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:198
+msgid "Order exists "
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:672
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:148
+msgid "Order fulfillments"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:670
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:146
+msgid "Order status"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:100
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:113
+msgid "Orders"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:217
+msgid "Orders Webhook URL"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:201
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1175
+msgid "Pending"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:118
+msgid "PHP Max Input Vars"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:111
+msgid "PHP Time Limit"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:42
+msgid "Please enter ID(s) of Shopify items that you want to import"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:145
+msgid "Please enter valid Shopify item ID(s)"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:890
+msgid "Please fill in your category title"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:981
+msgid "Please set mapping for all required fields"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:261
+msgid "Previous Page"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1169
+msgid "Price"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1184
+msgid "Product categories"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:240
+msgid "Product exists "
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1115
+msgid "Product images will be imported in the background."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:131
+msgid "Product not exist"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1177
+msgid "Product slug"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1167
+msgid "Product status"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:329
+msgid "Product Title"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:328
+msgid "Product/post ID"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:376
+msgid "Product/variation image"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:330
+msgid "Product/Variation/post IDs"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:99
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:244
+msgid "Products"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:889
+msgid "Products images are being imported in the background."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1035
+msgid "Products per step"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:301
+msgid "Products Webhook URL"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:200
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1174
+msgid "Publish"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1179
+msgid "Published date"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:315
+msgid "Remove all failed images from database"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:52
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:70
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:88
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:103
+msgid "Required"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:147
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:147
+msgid "Run cron at"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:129
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:130
+msgid "Run cron every"
+msgstr ""
+
+#. Name of the plugin
+msgid "S2W - Import Shopify to WooCommerce Premium"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:329
+msgid "S2W - Import Shopify to WooCommerce: \"Cron Orders Sync\" finishes."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:311
+msgid ""
+"S2W - Import Shopify to WooCommerce: \"Cron Orders Sync\" is running in the "
+"background."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:325
+msgid "S2W - Import Shopify to WooCommerce: \"Cron Products Sync\" finished."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:307
+msgid ""
+"S2W - Import Shopify to WooCommerce: \"Cron Products Sync\" is running in "
+"the background."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:62
+#, php-format
+msgid ""
+"S2W - Import Shopify to WooCommerce: %s images are being imported in the "
+"background."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:73
+#, php-format
+msgid "S2W - Import Shopify to WooCommerce: %s images are in the queue."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:97
+msgid ""
+"S2W - Import Shopify to WooCommerce: Product images are imported "
+"successfully."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:138
+#, php-format
+msgid ""
+"S2W - Sync product images: %s images are being imported in the background."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:156
+#, php-format
+msgid "S2W - Sync product images: %s images are still in the queue."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:182
+msgid "S2W - Sync product images: Product images are migrated successfully."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:275
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:271
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:751
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1131
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:368
+msgid "Save"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:181
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:181
+msgid "Second"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1353
+msgid "Select csv file to import"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:956
+msgid "Select file"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:242
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:243
+msgid "Select options to sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:223
+msgid "Set 0 to skip filtering orders by date range"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:962
+msgid "Settings & Mapping"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:254
+msgid "Shipping Address"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:674
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:150
+msgid "Shipping address"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1050
+msgid "Shopify metafield key"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:47
+msgid "Shopify Sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:216
+msgid "Shopify sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1331
+msgid "Shopify to Woo/Logs"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1323
+msgctxt "shopify_product_status"
+msgid "Active"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1324
+msgctxt "shopify_product_status"
+msgid "Archived"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/includes/data.php:1325
+msgctxt "shopify_product_status"
+msgid "Draft"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:742
+msgid "Show these options when clicking on \"Sync\" button on each order"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1122
+msgid "Show these options when clicking on \"Sync\" button on each product"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1158
+msgid "Skip"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:162
+msgid "Skip because customer exists"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:199
+msgid "Skip because order exists"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:242
+msgid "Skip because product exists"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:134
+msgid "Socket timeout"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1048
+msgid "Start at row"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:252
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1172
+msgid "Status"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1179
+msgid "Status of products after being successfully imported"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:103
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:120
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:262
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:280
+msgid "Status: "
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:187
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:218
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_by_id.php:297
+msgid "Successfully import "
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:133
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:766
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:293
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1146
+msgid "Sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:696
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1012
+msgid "Sync options"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:228
+msgid "Sync order date paid"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:123
+msgid ""
+"Sync orders even there are no changes in data in comparison to the previous "
+"sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:124
+msgid ""
+"Sync products even there are no changes in data in comparison to the "
+"previous sync"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:758
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1138
+msgid "Sync selected"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:141
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:273
+msgid "Sync which?"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:110
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_orders.php:123
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:269
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:283
+msgid "Synced field(s): "
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:17
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:18
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:27
+msgid "System Status"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1178
+msgid "Tags"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:415
+msgid ""
+"The product/post this image belongs to was deleted so this image is now "
+"removed from list"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:879
+msgid "These fields are required to map: {required_fields}"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:295
+msgid "This option is used for updating product via webhook"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:465
+msgid ""
+"This will remove all Failed images from database, do you want to continue?"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1168
+msgid "Title"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:182
+msgid "To WooCommerce"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:258
+msgid "Update existing product only"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1159
+msgid "Update(slower)"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1065
+msgid "Use global attributes"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:333
+msgid "Used for"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1175
+msgid "Variation attributes"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1176
+msgid "Variation SKU"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1174
+msgid "Variations"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:153
+msgid "View"
+msgstr ""
+
+#. Author of the plugin
+msgid "VillaTheme"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1073
+msgid ""
+"WC product filters plugin, Variations Swatch plugin... only work with global "
+"attributes."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:65
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:66
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:79
+msgid "Webhooks"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:89
+msgid "Webhooks shared secret"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:266
+msgid "Which order data do you want to sync?"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/update_products.php:1060
+msgid "Woo product meta key"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:1331
+msgid "WooCommerce Status/Logs"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/log.php:27
+msgid "You do not have sufficient permissions to access this page."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/error_images.php:435
+msgid "You don't have any error images."
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/webhooks.php:100
+msgid "You must create at least 1 webhook to see the shared secret"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:83
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:83
+msgid ""
+"You need to enter correct domain, API key and API secret to use this function"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_orders.php:142
+msgid "You should run cron for less than 300 orders per day"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/cron_update_products.php:142
+msgid "You should run cron for less than 300 products per day"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/system.php:32
+msgid "Your option value"
+msgstr ""
+
+#: C:/villatheme-2017/s2w-import-shopify-to-woocommerce/s2w-import-shopify-to-woocommerce/admin/import_csv.php:878
+msgid "{required_field} is required to map"
+msgstr ""
